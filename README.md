@@ -2,6 +2,10 @@
 
 A lightweight Flask web application powered by the Groq API that supports multi-turn chat conversations with input validation and a clean responsive UI.
 
+## Live Demo
+
+- **Web App:** [https://docker-ci-cd.vercel.app/](https://docker-ci-cd.vercel.app/)
+
 ## Features
 
 - **Multi-Turn Chat:** Sends conversation history (`user` and `assistant` messages) to `/chat` while capping history at 20 messages.
