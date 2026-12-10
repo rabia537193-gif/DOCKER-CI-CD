@@ -1,5 +1,11 @@
-.vercel
-.env*
-.env.local
-.venv/
+@"
+venv/
 __pycache__/
+*.pyc
+.env
+"@ | Add-Content -Path .gitignore
+
+git rm -r --cached venv
+git add .gitignore
+git commit -m "Remove venv from tracking and update .gitignore"
+git push
