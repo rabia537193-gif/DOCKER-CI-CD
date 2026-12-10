@@ -1,11 +1,13 @@
 @"
 venv/
+.VERCEL/
+.vercel/
 __pycache__/
 *.pyc
 .env
-"@ | Add-Content -Path .gitignore
+.env.*
+"@ | Set-Content -Path .gitignore
 
-git rm -r --cached venv
+git rm -rf --cached venv .VERCEL .env.local
 git add .gitignore
-git commit -m "Remove venv from tracking and update .gitignore"
-git push
+git commit -m "Remove sensitive and environment files and update gitignore"
